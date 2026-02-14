@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abdul Hafizh | Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    line-height: 1.6;
+    color: #333;
+    transition: 0.3s;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* NAVBAR */
+nav {
+    background: #111;
+    color: white;
+    padding: 15px 0;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    transition: 0.3s;
+}
+
+nav.scrolled {
+    background: #000;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.3);
+}
+
+nav .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #00adb5;
+}
+
+#darkToggle {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    color: white;
+}
+
+/* HEADER */
+header {
+    height: 100vh;
+    background: linear-gradient(to right, #00adb5, #0077b6);
+    display: flex;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding-top: 60px;
+}
+
+header h1 span {
+    color: #111;
+    background: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: white;
+    color: #0077b6;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #111;
+    color: white;
+}
+
+/* SECTION */
+.section {
+    padding: 80px 0;
+}
+
+.section.light {
+    background: #f4f4f4;
+}
+
+h2 {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* SKILLS */
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 8px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* PROJECTS */
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.project-card {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #111;
+    color: white;
+}
+
+/* ANIMATION */
+.hidden {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.6s ease;
+}
+
+.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* DARK MODE */
+body.dark {
+    background: #111;
+    color: white;
+}
+
+body.dark .section.light {
+    background: #222;
+}
+
+body.dark .card,
+body.dark .project-card {
+    background: #333;
+    color: white;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="container">
+        <h2>MyPortfolio</h2>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><button id="darkToggle">🌙</button></li>
+        </ul>
+    </div>
+</nav>
+
+<header>
+    <div class="container">
+        <h1>Hello, I'm <span>Abdul Hafizh</span></h1>
+        <p>Aspiring Software Engineer | Frontend Enthusiast</p>
+        <a href="#projects" class="btn">View My Work</a>
+    </div>
+</header>
+
+<section id="about" class="section">
+    <div class="container">
+        <h2>About Me</h2>
+        <p>I am passionate about building clean and responsive websites. Currently improving my skills in HTML, CSS, and JavaScript.</p>
+    </div>
+</section>
+
+<section id="skills" class="section light">
+    <div class="container">
+        <h2>Skills</h2>
+        <div class="skills-grid">
+            <div class="card">HTML</div>
+            <div class="card">CSS</div>
+            <div class="card">JavaScript</div>
+            <div class="card">Git & GitHub</div>
+        </div>
+    </div>
+</section>
+
+<section id="projects" class="section">
+    <div class="container">
+        <h2>Projects</h2>
+        <div class="project-grid">
+            <div class="project-card">
+                <h3>Landing Page</h3>
+                <p>Responsive landing page using HTML & CSS.</p>
+            </div>
+            <div class="project-card">
+                <h3>Simple Calculator</h3>
+                <p>Basic calculator built with JavaScript.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="section light">
+    <div class="container">
+        <h2>Contact</h2>
+        <p>Email: abdulhafizhlubisss@gmail.com</p>
+        <p>GitHub: github.com/username</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Abdul Hafizh. All rights reserved.</p>
+</footer>
+
+<script>
+// Navbar scroll effect
+const nav = document.querySelector("nav");
+window.addEventListener("scroll", () => {
+    if (window.scrollY > 50) {
+        nav.classList.add("scrolled");
+    } else {
+        nav.classList.remove("scrolled");
+    }
+});
+
+// Fade-in animation
+const sections = document.querySelectorAll(".section");
+const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add("show");
+        }
+    });
+}, { threshold: 0.2 });
+
+sections.forEach(section => {
+    section.classList.add("hidden");
+    observer.observe(section);
+});
+
+// Dark mode toggle
+document.getElementById("darkToggle")
+.addEventListener("click", () => {
+    document.body.classList.toggle("dark");
+});
+</script>
+
+</body>
+</html>
